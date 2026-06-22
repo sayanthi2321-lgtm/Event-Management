@@ -1,0 +1,103 @@
+/* Tablet layout: 768px to 1024px. */
+@media (min-width: 768px) {
+  .section-padding {
+    padding: 88px 0;
+  }
+
+  h1 {
+    font-size: 4rem;
+  }
+
+  h2 {
+    font-size: 2.55rem;
+  }
+
+  .hero {
+    min-height: 88vh;
+    padding-bottom: 80px;
+  }
+
+  .services-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .about-layout,
+  .contact-layout {
+    align-items: center;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .testimonial-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .footer-layout {
+    align-items: start;
+    grid-template-columns: 1.5fr 1fr auto;
+  }
+}
+
+/* Desktop layout: above 1024px. */
+@media (min-width: 1025px) {
+  .navbar {
+    padding: 0;
+  }
+
+  .menu-toggle {
+    display: none;
+  }
+
+  .nav-links {
+    align-items: center;
+    background: transparent;
+    border: 0;
+    box-shadow: none;
+    display: flex;
+    gap: 8px;
+    padding: 0;
+    position: static;
+  }
+
+  .nav-links a {
+    color: #ffffff;
+  }
+
+  .site-header.is-sticky .nav-links a {
+    color: var(--color-text);
+  }
+
+  .nav-links a:hover,
+  .nav-links a:focus-visible {
+    background: rgba(255, 232, 240, 0.2);
+    color: #ffffff;
+  }
+
+  .site-header.is-sticky .nav-links a:hover,
+  .site-header.is-sticky .nav-links a:focus-visible {
+    background: var(--color-rose-soft);
+    color: var(--color-primary-dark);
+  }
+
+  .services-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .contact-form {
+    padding: 30px;
+  }
+}
+
+/* Mobile-specific refinements under 768px. */
+@media (max-width: 767px) {
+  .logo span:last-child {
+    max-width: 160px;
+  }
+
+  .hero {
+    min-height: 86vh;
+  }
+
+  .stats {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Event Management creates polished corporate, wedding, and social events with expert planning, production, and guest experience design.">
+  <title>Event Management | Modern Event Planning</title>
+  
+  <!-- Google Fonts: two font families used across the landing page. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+  <!-- External stylesheets split into base styles and responsive rules. -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <header class="site-header" id="image/Untitled_design-removebg-preview">
+    <nav class="navbar" aria-label="Primary navigation">
+      <a href="index.html" class="logo" aria-label="Event Management home">
+    <img src="images/Untitled_design-removebg-preview.png" alt="Sayanthi Event Management" width="100">
+        <span>Event Management</span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="nav-links">
+        <li><a href="#services">Services</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#testimonials">Testimonials</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero section introduces the offer and primary CTA. -->
+    <section class="hero section-fade" aria-labelledby="hero-title">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <p class="eyebrow">Luxury planning for memorable moments</p>
+        <h1 id="hero-title">Designing events that feel effortless, elegant, and alive.</h1>
+        <p class="hero-text">From intimate celebrations to large-scale corporate productions, our team handles every detail with calm precision and creative taste.</p>
+        <a class="btn btn-primary" href="#contact">Plan Your Event</a>
+      </div>
+    </section>
+
+    <!-- Services use CSS Grid for clean, responsive cards. -->
+    <section class="services section-padding section-fade" id="services" aria-labelledby="services-title">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">What we do</p>
+          <h2 id="services-title">Services for every stage of the celebration</h2>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card">
+            <span class="service-icon" aria-hidden="true">01</span>
+            <h3>Corporate Events</h3>
+            <p>Launches, conferences, award nights, and team experiences planned with brand polish and operational clarity.</p>
+          </article>
+
+          <article class="service-card">
+            <span class="service-icon" aria-hidden="true">02</span>
+            <h3>Weddings</h3>
+            <p>Beautiful ceremonies and receptions shaped around your story, style, schedule, and guest comfort.</p>
+          </article>
+
+          <article class="service-card">
+            <span class="service-icon" aria-hidden="true">03</span>
+            <h3>Private Parties</h3>
+            <p>Milestone birthdays, anniversaries, and social gatherings with thoughtful design and seamless hosting.</p>
+          </article>
+
+          <article class="service-card">
+            <span class="service-icon" aria-hidden="true">04</span>
+            <h3>Production Support</h3>
+            <p>Vendor coordination, timelines, staging, lighting, sound, and on-site management from setup to wrap.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- About section combines text and image in a flexible layout. -->
+    <section class="about section-padding section-fade" id="about" aria-labelledby="about-title">
+      <div class="container about-layout">
+        <div class="about-image-wrap">
+          <img src="images/Wedd.jpg" alt="Elegant event table setting with lights and flowers" class="about-image">
+        </div>
+
+        <div class="about-content">
+          <p class="eyebrow">About us</p>
+          <h2 id="about-title">A planning studio built around trust, taste, and calm execution.</h2>
+          <p>Event Management partners with clients who want the process to feel as considered as the final moment. We balance creative direction with practical planning, keeping budgets, schedules, vendors, and guest experience aligned.</p>
+          <p>Our approach is collaborative, transparent, and detail-rich, so every event feels personal without becoming stressful.</p>
+
+          <div class="stats" aria-label="Company highlights">
+            <div>
+              <strong>250+</strong>
+              <span>Events delivered</span>
+            </div>
+            <div>
+              <strong>98%</strong>
+              <span>Client satisfaction</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials section includes customer quotes in article cards. -->
+    <section class="testimonials section-padding section-fade" id="testimonials" aria-labelledby="testimonials-title">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Client notes</p>
+          <h2 id="testimonials-title">Loved by hosts, teams, and guests</h2>
+        </div>
+
+        <div class="testimonial-grid">
+          <article class="testimonial-card">
+            <p>"They understood the mood we wanted immediately. The entire evening felt polished, warm, and completely stress-free."</p>
+            <h3>Amelia Fernando</h3>
+            <span>Wedding Client</span>
+          </article>
+
+          <article class="testimonial-card">
+            <p>"Our product launch had a tight timeline, but their planning kept every vendor and every moment perfectly on track."</p>
+            <h3>David Perera</h3>
+            <span>Marketing Director</span>
+          </article>
+
+          <article class="testimonial-card">
+            <p>"The team brought creative ideas without losing sight of the details. Guests still talk about the experience."</p>
+            <h3>Nadia Silva</h3>
+            <span>Private Event Host</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact form validation is handled in js/script.js. -->
+    <section class="contact section-padding section-fade" id="contact" aria-labelledby="contact-title">
+      <div class="container contact-layout">
+        <div class="contact-intro">
+          <p class="eyebrow">Start planning</p>
+          <h2 id="contact-title">Tell us what you are imagining.</h2>
+          <p>Share a few details and we will respond with next steps for planning, budget, and availability.</p>
+        </div>
+
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="form-group">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" placeholder="Your name">
+            <small class="error-message"></small>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com">
+            <small class="error-message"></small>
+          </div>
+
+          <div class="form-group">
+            <label for="eventType">Event Type</label>
+            <input type="text" id="eventType" name="eventType" placeholder="Wedding, corporate event, party...">
+            <small class="error-message"></small>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell us about the date, guest count, location, and vision."></textarea>
+            <small class="error-message"></small>
+          </div>
+
+          <button class="btn btn-primary" type="submit">Send Inquiry</button>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-layout">
+      <div>
+        <a class="logo footer-logo" href="images/Untitled_design-removebg-preview.png" aria-label="Event Management home">
+          <span class="logo-mark"><img src="images/Untitled_design-removebg-preview.png" alt="Logo"></span>
+          <span>Event Management</span>
+        </a>
+        <p>Professional planning for gatherings with clarity, beauty, and care.</p>
+      </div>
+
+      <ul class="footer-links" aria-label="Footer navigation">
+        <li><a href="#services">Services</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#testimonials">Reviews</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="social-links" aria-label="Social media links">
+        <a href="#" aria-label="Instagram">IG</a>
+        <a href="#" aria-label="Facebook">FB</a>
+        <a href="#" aria-label="LinkedIn">IN</a>
+      </div>
+    </div>
+    <p class="copyright">&copy; 2026 Event Management. All rights reserved.</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
